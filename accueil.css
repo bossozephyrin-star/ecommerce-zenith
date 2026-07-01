@@ -1,0 +1,121 @@
+/* Style général */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* ZONE 1 : Le grand bandeau bleu */
+.header-principal {
+  background-color: #2c3e66;
+  padding: 20px 6%;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ZONE 2 : La barre d'onglets (On la force à être fine) */
+.barre-onglets {
+  background-color: #eef2f5;
+  padding: 0 6%;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.barre-onglets ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+/* Liens : On gère la hauteur pour forcer la ligne à aller tout en bas */
+.barre-onglets ul li {
+  display: flex;
+}
+
+.barre-onglets ul li a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 4px; /* Moins de hauteur pour affiner la barre */
+  margin-bottom: -1px; /* Force le lien à descendre sur la ligne de séparation */
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+/* Onglet actif ou survolé : la ligne se colle parfaitement en bas */
+.barre-onglets ul li a:hover,
+.barre-onglets ul li a.active {
+  color: #2c3e66;
+  border-bottom: 3px solid #2c3e66;
+}
+/* --- SECTION CONTENU : BANNIÈRE D'ACCUEIL --- */
+
+/* Style du conteneur principal */
+main {
+  padding: 40px 6%; /* Aligné sur les mêmes marges que l'en-tête */
+}
+
+/* La boîte de la bannière */
+.banniere {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #eef2f5
+  ); /* Un dégradé très propre et lumineux */
+  border: 1px solid #e0e6ed;
+  border-radius: 8px; /* Coins arrondis modernes */
+  padding: 60px 40px;
+  text-align: center; /* Centre tout le texte au milieu */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Ombre légère pour donner du relief */
+}
+
+/* Conteneur du texte */
+.banniere-contenu {
+  max-width: 800px;
+  margin: 0 auto; /* Centre le bloc sur la page */
+}
+
+/* Le grand titre de bienvenue */
+.banniere-contenu h2 {
+  font-size: 32px;
+  color: #2c3e66; /* Le bleu marine emblématique de votre site */
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* Le texte de description */
+.banniere-contenu p {
+  font-size: 18px;
+  color: #555555;
+  line-height: 1.6; /* Espace agréable entre les lignes */
+  margin-bottom: 30px;
+}
+
+/* Le bouton d'action "Voir nos produits" */
+.banniere-contenu .bouton-action {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #2c3e66; /* Bouton bleu marine comme ceux d'Adriano */
+  color: #ffffff; /* Texte blanc */
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 4px; /* Coins légèrement arrondis comme ses boutons "Ajouter au panier" */
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Petit effet sympa quand on passe la souris sur le bouton */
+.banniere-contenu .bouton-action:hover {
+  background-color: #1e2b4a; /* Devient un poil plus foncé au survol */
+  transform: translateY(-2px); /* Légère impulsion vers le haut */
+}
