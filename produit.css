@@ -1,0 +1,160 @@
+/* --- REGLES GENERALES --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa; /* Gris très clair pour le fond complet */
+  color: #212529; /* Texte presque noir */
+}
+
+/* --- 1. HEADER --- */
+.main-header {
+  background-color: #1d3557; /* Bleu tech / primaire */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-bar input {
+  padding: 8px 15px;
+  width: 300px;
+  border: none;
+  border-radius: 4px;
+}
+
+.header-icons .icon {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* --- 2. NAVIGATION --- */
+.main-nav {
+  background-color: #f1f1f1;
+  border-bottom: 1px solid #ddd;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  padding: 10px 30px;
+}
+
+.main-nav li {
+  margin-right: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.main-nav a.active {
+  color: #1d3557;
+  border-bottom: 2px solid #1d3557;
+}
+
+/* --- 3. STRUCTURE PRINCIPALE (FLEXBOX) --- */
+.main-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* Barre latérale (Sidebar) */
+.sidebar {
+  flex: 1; /* Prend environ 25% de la place */
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Ombre douce */
+  margin-right: 30px;
+  height: fit-content;
+}
+
+.filter-group {
+  margin-top: 20px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* Grille des produits */
+.products-grid {
+  flex: 3; /* Prend environ 75% de la place */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Espace entre les cartes */
+}
+
+/* --- 4. CARTE PRODUIT --- */
+.product-card {
+  background-color: white;
+  width: calc(33.333% - 14px); /* 3 cartes par ligne */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px); /* Animation quand on passe la souris */
+}
+
+.product-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.product-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.product-rating {
+  font-size: 14px;
+  color: #ffb703; /* Jaune/orange pour les étoiles */
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e63946; /* Rouge ou orange pour faire ressortir le prix */
+  margin-bottom: 15px;
+}
+
+.btn-add-cart {
+  width: 100%;
+  background-color: #1d3557; /* Bleu primaire */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-add-cart:hover {
+  background-color: #457b9d; /* Changement de bleu au survol */
+}

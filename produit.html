@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nos Produits - E-Commerce Zenith</title>
+    <link rel="stylesheet" href="/produit.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo">Ecommerce-Zenith</div>
+      <div class="search-bar">
+        <input type="text" placeholder="Rechercher un produit..." />
+      </div>
+      <div class="header-icons">
+        <span class="icon">👤 Compte</span>
+        <span class="icon">🛒 Panier (0)</span>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#" class="active">Produits</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="main-container">
+      <aside class="sidebar">
+        <h3>Filtres</h3>
+        <div class="filter-group">
+          <h4>Catégories</h4>
+          <label><input type="checkbox" /> Vêtements</label>
+          <label><input type="checkbox" /> Électronique</label>
+          <label><input type="checkbox" /> Accessoires</label>
+        </div>
+        <div class="filter-group">
+          <h4>Prix</h4>
+          <label>Max: 100€</label>
+          <input type="range" min="0" max="500" />
+        </div>
+      </aside>
+
+      <section class="products-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://via.placeholder.com/250" alt="Produit Zenith" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Article Zenith Standard</h3>
+            <p class="product-rating">⭐⭐⭐⭐☆ (4.5)</p>
+            <p class="product-price">49.99 €</p>
+            <button class="btn-add-cart">Ajouter au panier</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://via.placeholder.com/250" alt="Produit Zenith" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Article Zenith Premium</h3>
+            <p class="product-rating">⭐⭐⭐⭐⭐ (5.0)</p>
+            <p class="product-price">89.99 €</p>
+            <button class="btn-add-cart">Ajouter au panier</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://via.placeholder.com/250" alt="Produit Zenith" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Édition Limitée</h3>
+            <p class="product-rating">⭐⭐⭐⭐☆ (4.2)</p>
+            <p class="product-price">120.00 €</p>
+            <button class="btn-add-cart">Ajouter au panier</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
